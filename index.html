@@ -70,11 +70,43 @@
           ]
         },
         {
+          "@type": ["LocalBusiness", "ProfessionalService"],
+          "@id": "#studio",
+          "name": "Gbadebo Arts — Charcoal & Graphite Portrait Studio",
+          "alternateName": "Gbadebo Olatoyan Art Studio",
+          "description": "Hyperrealistic hand-drawn charcoal and graphite portrait studio in Osun State, Nigeria, accepting custom portrait commissions across Osogbo, Ile-Ife, Ede, Ilesa, Lagos, Abuja, Ibadan, and worldwide.",
+          "image": "assets/images/plate-01.jpg",
+          "founder": { "@id": "#artist" },
+          "email": "mailto:gbadeboolatoyan@gmail.com",
+          "telephone": "+2348151327160",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Osun State",
+            "addressCountry": "NG"
+          },
+          "areaServed": [
+            { "@type": "State", "name": "Osun State" },
+            { "@type": "City", "name": "Osogbo" },
+            { "@type": "City", "name": "Ile-Ife" },
+            { "@type": "City", "name": "Ede" },
+            { "@type": "City", "name": "Ilesa" },
+            { "@type": "City", "name": "Lagos" },
+            { "@type": "City", "name": "Abuja" },
+            { "@type": "City", "name": "Ibadan" },
+            { "@type": "Country", "name": "Nigeria" },
+            "Worldwide"
+          ],
+          "sameAs": [
+            "https://instagram.com/gbadebo_arts"
+          ]
+        },
+        {
           "@type": "Service",
           "@id": "#commission-service",
           "name": "Custom Hand-Drawn Charcoal & Graphite Portrait Commissions",
           "serviceType": "Fine Art Portrait Commission",
-          "provider": { "@id": "#artist" },
+          "provider": { "@id": "#studio" },
           "areaServed": [
             { "@type": "State", "name": "Osun State" },
             { "@type": "Country", "name": "Nigeria" },
@@ -87,7 +119,22 @@
           "@id": "#gallery",
           "name": "Gbadebo Arts — Selected Charcoal & Graphite Works",
           "creator": { "@id": "#artist" },
-          "description": "A curated archive of 13 hyperrealistic charcoal and graphite drawings on paper by Nigerian artist Gbadebo Olatoyan."
+          "description": "A curated archive of 13 hyperrealistic charcoal and graphite drawings on paper by Nigerian artist Gbadebo Olatoyan.",
+          "hasPart": [
+            { "@type": "VisualArtwork", "name": "Plate 01", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-01.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 02", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-02.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 03", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-03.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 04", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-04.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 05", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-05.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 06", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-06.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 07", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-07.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 08", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-08.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 09", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-09.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 10", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-10.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 11", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-11.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 12", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-12.jpg", "creator": { "@id": "#artist" } },
+            { "@type": "VisualArtwork", "name": "Plate 13", "artMedium": "Charcoal & graphite on paper", "artform": "Drawing", "image": "assets/images/plate-13.jpg", "creator": { "@id": "#artist" } }
+          ]
         },
         {
           "@type": "FAQPage",
@@ -225,6 +272,23 @@
         <div class="gallery-grid" id="gallery-grid">
           <!-- Populated cleanly from assets/js/artworks.js -->
         </div>
+        <noscript>
+          <div class="gallery-grid">
+            <figure class="art-card"><img src="assets/images/plate-01.jpg" alt="Plate 01 — Hyperrealistic charcoal portrait with water streaming across closed eyes by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 01</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-02.jpg" alt="Plate 02 — Hyperrealistic charcoal portrait of a smiling man with water cascading across his face by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 02</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-03.jpg" alt="Plate 03 — Conceptual charcoal portrait of hands gripping a knitted balaclava by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 03</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-04.jpg" alt="Plate 04 — Expressive hyperrealistic charcoal study of a young man holding his head by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 04</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-05.jpg" alt="Plate 05 — Hyperrealistic charcoal and graphite tribute portrait of Kobe Bryant by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 05</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-06.jpg" alt="Plate 06 — High-detail charcoal portrait of a woman with natural textured hair by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 06</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-07.jpg" alt="Plate 07 — Hyperrealistic charcoal portrait of a young man in dramatic lighting by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 07</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-08.jpg" alt="Plate 08 — Intricate charcoal and graphite study of skin texture and freckles by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 08</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-09.jpg" alt="Plate 09 — Three-quarter charcoal and graphite portrait of a bearded young man by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 09</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-10.jpg" alt="Plate 10 — Charcoal portrait of a smiling woman in braided hair and earrings by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 10</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-11.jpg" alt="Plate 11 — Full-tone charcoal portrait of a man in a ribbed turtleneck and watch by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 11</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-12.jpg" alt="Plate 12 — Charcoal and graphite portrait of a bearded man in a collared jacket by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 12</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+            <figure class="art-card"><img src="assets/images/plate-13.jpg" alt="Plate 13 — Hyperrealistic charcoal and graphite portrait of a young man in glasses by Gbadebo Olatoyan" loading="lazy" /><figcaption class="art-meta"><span class="art-plate">Plate 13</span><span class="art-medium">Charcoal &amp; graphite on paper</span></figcaption></figure>
+          </div>
+        </noscript>
       </div>
     </section>
 
@@ -249,7 +313,7 @@
             Gbadebo Olatoyan is a Nigerian visual artist based in <strong>Osun State, Nigeria</strong>, working primarily in hyperrealistic charcoal and graphite portraiture. Working strictly by hand on archival drawing paper, he builds deep tonal range and lifelike detail &mdash; from individual hair coils and woven fabric to water cascading across skin.
           </p>
           <p>
-            Each drawing takes dozens of hours of slow layering, blending, and fine highlight lifting. Beyond personal conceptual studies, Gbadebo accepts private portrait commissions for collectors, families, and gifts across Osun State, Lagos, Abuja, Nigeria, and worldwide.
+            Each drawing takes dozens of hours of slow layering, blending, and fine highlight lifting. Beyond personal conceptual studies, Gbadebo accepts private portrait commissions for collectors, families, and gifts across <strong>Osun State (Osogbo, Ile-Ife, Ede, Ilesa)</strong>, Lagos, Abuja, Ibadan, nationwide in Nigeria, and worldwide.
           </p>
 
           <div class="studio-facts">
