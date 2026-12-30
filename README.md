@@ -1,14 +1,12 @@
-# Gbadebo Arts
+# Gbadebo Arts — Fine-Art Portfolio & Commissions
 
-Welcome to the **Gbadebo Arts** repository.
+Portfolio and commission website for **Gbadebo Olatoyan** (`Gbadebo Arts`), showcasing 13 hyperrealistic hand-drawn charcoal and graphite works on paper.
 
-This project is currently being set up. Documentation, setup instructions, and project details will be added as development progresses.
+## Tech Stack
+- Zero-dependency static HTML, CSS, and vanilla JavaScript (no build step, deploys instantly on Vercel, Netlify, or GitHub Pages).
+- Features an asymmetric archival-paper gallery, full-screen darkroom lightbox with 1.8x stroke-inspection zoom and keyboard/swipe navigation, and a pre-filled WhatsApp/Email commission brief builder.
 
-## Status
-
-- Initial repository setup complete.
-- Code and assets coming soon.
-
-## Contact
-
-- GitHub: [@gbadeboolatoyan-prog](https://github.com/gbadeboolatoyan-prog)
+## Updating Contact Handles or Artwork Titles
+Edit the single config file: `assets/js/artworks.js`
+- Set `whatsappTarget`, `email`, `instagram`, `tiktok`, and `x` inside `ARTIST_CONFIG`.
+- Add titles or new plates to the `ARTWORKS` array anytime.
