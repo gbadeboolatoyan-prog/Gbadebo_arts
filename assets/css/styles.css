@@ -653,6 +653,61 @@ textarea {
   min-height: 1.2em;
 }
 
+/* ---------- FAQ Section (AEO / Answer-First) ---------- */
+.faq-section {
+  background: var(--paper-bright);
+  border-top: 1px solid var(--hairline);
+}
+
+.faq-list {
+  max-width: 840px;
+  border-top: 1px solid var(--hairline);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 0;
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+  content: "\2212";
+}
+
+.faq-item p {
+  margin: 0 0 22px;
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+  max-width: 68ch;
+  line-height: 1.68;
+}
+
 /* ---------- Darkroom Lightbox ---------- */
 .lightbox {
   position: fixed;

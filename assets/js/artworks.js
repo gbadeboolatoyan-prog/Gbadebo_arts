@@ -9,12 +9,12 @@ window.ARTIST_CONFIG = {
   brandName: "Gbadebo Arts",
   artistName: "Gbadebo Olatoyan",
   discipline: "Hyperrealistic Charcoal & Graphite on Paper",
-  location: "Nigeria · Worldwide Commissions",
+  location: "Osun State, Nigeria · Worldwide Commissions",
   // Enter WhatsApp number in international format without + or spaces (e.g. "2348012345678")
   // or a WhatsApp username (e.g. "gbadebo_arts")
-  whatsappTarget: "",
-  email: "hello@gbadeboarts.com",
-  instagram: "", // e.g. "https://instagram.com/gbadebo_arts"
+  whatsappTarget: "2348151327160",
+  email: "gbadeboolatoyan@gmail.com",
+  instagram: "https://instagram.com/gbadebo_arts",
   tiktok: "",    // e.g. "https://tiktok.com/@gbadebo_arts"
   x: "",         // e.g. "https://x.com/gbadebo_arts"
   portraitSrc: "assets/images/artist-portrait.jpg",
