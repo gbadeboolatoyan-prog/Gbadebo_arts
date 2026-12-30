@@ -894,3 +894,21 @@ textarea {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Strict CSP-safe spacing utilities */
+.commission-lead-note {
+  margin-top: 14px;
+}
+
+.footer-brand-mark {
+  font-size: 1.35rem;
+}
+
+.footer-copyright {
+  margin: 4px 0 0;
+}
+
+.lightbox-hint {
+  font-size: 0.78rem;
+  color: rgba(246, 243, 236, 0.55);
+}
